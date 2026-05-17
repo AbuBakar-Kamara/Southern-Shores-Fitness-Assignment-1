@@ -1,4 +1,5 @@
 # Southern Shores Fitness
+**GithubLink:**  https://github.com/AbuBakar-Kamara/Southern-Shores-Fitness-Assignment-1.git
 
 **Student Name:** Abubakar Kamara  
 **Course:** COMP 1023 / COMP 1048 Object Oriented Programming  
